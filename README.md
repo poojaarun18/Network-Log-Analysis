@@ -1,51 +1,49 @@
+
 # Network Log Analysis and False Positive Identification
 
 ## Internship
-Swynex Technologies – Security Analyst Internship
+Swynex Technologies - Security Analyst Internship
+Task 02
 
-## Task
-Task 02 – Analyze Supplied Network Logs
+## Objective
+Analyze supplied fictional network logs, group alerts by asset,
+and identify potential false-positive candidates.
 
-## Project Objective
-Analyze fictional network logs, group security alerts by asset, and identify potential false-positive candidates.
-
-## Technologies Used
+## Technologies
 - Python
 - Google Colab
 - Pandas
 - NumPy
 
-## Project Workflow
-1. Upload network log CSV files.
+## Methodology
+1. Load the supplied CSV datasets.
 2. Inspect missing values and duplicate records.
 3. Group alerts by asset.
 4. Identify potential false-positive candidates.
-5. Perform validation tests.
-6. Export analysis reports.
+5. Perform three validation tests.
+6. Export analysis results.
 
-## Dataset
-- practice-data.csv
-- data-dictionary.csv
-- validation-template.csv
+## Assumption
+Low-severity alerts with an allow decision are marked as
+potential false-positive candidates for manual verification.
+They are not confirmed false positives.
 
-## Validation Results
-| Test | Result |
-|---|---|
-| Normal Input | PASS |
-| Empty Input | PASS |
-| Invalid Severity | PASS |
+## Validation
+T01: Normal input - PASS
+T02: Empty input - PASS
+T03: Invalid severity - PASS
 
-## Project Outputs
+## Limitations
+The supplied data contains no confirmed false-positive labels.
+This is a fictional practice dataset, not a production security audit.
+
+## Outputs
 - log_analysis.csv
 - asset_summary.csv
 - false_positive_candidates.csv
 - validation_results.csv
+- data_dictionary.csv
 
-## Assumption
-Low-severity alerts with an allow decision are marked as potential false-positive candidates for manual verification. They are not confirmed false positives.
-
-## Limitations
-The supplied data does not contain confirmed false-positive labels. This project uses fictional practice data and is not a production security assessment.
-
-## Conclusion
-Successfully completed the network log analysis workflow using Python and Google Colab.
+## Execution
+Upload the three original CSV files to Google Colab
+and execute the notebook cells in order.
