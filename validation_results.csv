@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal Input,Valid input accepted,Validation successful,PASS,Original practice dataset
+T02,Empty Input,Empty input rejected,Empty input rejected,PASS,Empty DataFrame
+T03,Constraint Violation,Invalid severity rejected,Invalid severity detected,PASS,Severity changed to urgent
